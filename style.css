@@ -607,6 +607,21 @@ ul, ol {
     animation: spinRing 20s linear infinite;
 }
 
+/* الصورة داخل الدائرة */
+.teacher-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        /* ← تغطي المساحة بدون تشويه */
+    object-position: center top;  /* ← تركيز الوجه في الأعلى */
+    border-radius: 50%;       /* ← دائرة مثالية */
+    transition: 0.3s ease;
+}
+
+/* تأثير hover */
+.avatar-inner:hover .teacher-photo {
+    transform: scale(1.05);   /* ← تكبير خفيف عند المرور */
+}
+
 @keyframes spinRing {
     from { transform: rotate(0deg); }
     to { transform: rotate(360deg); }
